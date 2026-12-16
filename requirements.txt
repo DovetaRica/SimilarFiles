@@ -1,0 +1,8 @@
+PySide6-Essentials==6.8.3
+numpy==2.2.6
+scipy==1.15.3
+datasketch==1.6.5
+charset-normalizer==3.4.4
+OpenCC==1.4.2
+pyinstaller==6.16.0
+av==19.1.0
